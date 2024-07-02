@@ -11,7 +11,7 @@ Follow the [instructions](https://classic.yarnpkg.com/en/docs/install#mac-stable
 Then simply run 
 `yarn install` to automatically install all the dependencies of Cress.
 
-Note: the latest working version of node is `v16.20.2` with npm `v8.19.4`
+Note: the latest working version of node is `v18.20.3` with npm `v10.7.0`
 
 ## Build and Run Cress
 Cress uses webpack. You can build Cress by running
