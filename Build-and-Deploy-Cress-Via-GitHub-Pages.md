@@ -37,8 +37,9 @@ git checkout gh-pages
 
 5. Commit and push changes
 
-If developing `.html` files, make sure to also update
+If developing `.html` files, make sure to also manually update:
 
 - `index.html`
 - `dashboard.html`
 - `editor.html`
+These files are located in `dev/server/`
